@@ -1,9 +1,9 @@
 // Do not modify this file
 import {
-  convertDaysToHours,
-  convertHoursToDays,
   convertHoursToMinutes,
   convertMinutesToHours,
+  convertDaysToHours,
+  convertHoursToDays,
   convertMinutesToSeconds,
   convertSecondsToMinutes
 } from './date.js';

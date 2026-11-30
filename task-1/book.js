@@ -1,8 +1,7 @@
 function isBookApplicable(searchString) {
-  if(searchString.toLowerCase().trim() === "javascript")
-  {
+  if (searchString.toLowerCase().trim().includes("javascript")) {
     return true;
-  }else{
+  } else {
     return false;
   }
 }
